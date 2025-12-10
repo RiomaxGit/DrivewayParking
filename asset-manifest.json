@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/DrivewayParking/static/css/main.db40a8f9.css",
+    "main.js": "/DrivewayParking/static/js/main.5d8d8d8a.js",
+    "static/js/453.bb937b33.chunk.js": "/DrivewayParking/static/js/453.bb937b33.chunk.js",
+    "index.html": "/DrivewayParking/index.html",
+    "main.db40a8f9.css.map": "/DrivewayParking/static/css/main.db40a8f9.css.map",
+    "main.5d8d8d8a.js.map": "/DrivewayParking/static/js/main.5d8d8d8a.js.map",
+    "453.bb937b33.chunk.js.map": "/DrivewayParking/static/js/453.bb937b33.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db40a8f9.css",
+    "static/js/main.5d8d8d8a.js"
+  ]
+}
